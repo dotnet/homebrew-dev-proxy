@@ -1,20 +1,20 @@
 class DevProxyBeta < Formula
-  proxyVersion = "4.0.0-beta.14"
+  proxyVersion = "4.1.0-beta.1"
   if OS.linux?
     if Hardware::CPU.arm?
       proxyArch = "linux-arm64"
-      proxySha = "d6777a9674ba16a805460adac4d390c84cf389240856db71b311bc49da104bee"
+      proxySha = "a416597446a205a2ea4bdadb9dcdef65d959fb87be5b48ca3e71fbaa5143e0fd"
     else
       proxyArch = "linux-x64"
-      proxySha = "499e722a30b1785b027f6f2ba8f2d7ca9c8d60c03b25b6e45fea60e33169729e"
+      proxySha = "d985759bf8f8a271a27647d88528daa0cf47e49421022fb5c602e236759f20ca"
     end
   else
     if Hardware::CPU.arm?
       proxyArch = "osx-arm64"
-      proxySha = "f9ca9074d5cd8be8d00500486d34b7d8b6f4e514ec7d09c6fdc974e9c803de3c"
+      proxySha = "973b5caae77ef005b014d375b81a4aba1aadc7487f84a08108c49440008903e0"
     else
       proxyArch = "osx-x64"
-      proxySha = "05920e0445c586e0f423cf2b75f59b984e240e20b5ec5afb301a7498fdd98cd8"
+      proxySha = "6c82e640488f87f483a442fa40a02544894a65b5e3057757b1c2954b2904be47"
     end
   end
 
